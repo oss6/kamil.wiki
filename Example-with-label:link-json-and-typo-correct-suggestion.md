@@ -15,13 +15,14 @@ https://github.com/englishextra/englishextra.github.io/tree/master/cdn (for dyna
 
 To see what the code is doing find pages with search boxes here https://englishextra.github.io/
 
-This amateur code does the following using kamil autocomplete
+This amateur code does the following using kamil autocomplete:
+
  * shows suggestions based on json [{"label":"blabla","link":"path to some page"}]
  * limits output of suggestions
  * truncates suggestion text
  * suggests and fixes en/ru keyboard layout typos
 
-The main trick here is that another UL (suggesting typo fixed input string) with `kamil-autocomplete` class is created and shown when the original UL with the same class is hidden because there no matches with json data. When there is kamil autocomplete suggestion - the twin UL is hidden.
+The main trick here is that another UL (suggesting keyboard layout typo fixed input string) with `kamil-autocomplete` class is created and shown when the original UL with the same class is hidden because there no matches with json data. When there is kamil autocomplete suggestion - the twin UL is hidden.
 
 This had to be done because by simply appending LI's to original UL doesn't allow to bind you custom events on LI's click.
 ```
