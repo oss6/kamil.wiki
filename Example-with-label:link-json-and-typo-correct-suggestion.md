@@ -43,12 +43,6 @@ This had to be done because by simply appending LI's to original UL doesn't allo
 	search_json_src = "/libs/contents/json/search.json";
 	if (search_form && text) {
 		/*!
-		 * clear input on form submit
-		 */
-		evento.add(search_form, "submit", function () {
-			text.value = "";
-		});
-		/*!
 		 * Call to function with anonymous callback
 		 */
 		loadJSON(search_json_src, function (response) {
