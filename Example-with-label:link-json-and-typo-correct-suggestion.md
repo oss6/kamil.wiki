@@ -1,4 +1,4 @@
-Just to share unminified production code:
+Just to share unminified production code, and perhaps, to give some boost or reason to live for the awesome kamil script:
 
 Github hosted libs used:
 
@@ -18,8 +18,12 @@ To see what the code is doing find pages with search boxes here https://englishe
 This amateur code does the following using kamil autocomplete
  * shows suggestions based on json [{"label":"blabla","link":"path to some page"}]
  * limits output of suggestions
+ * truncates suggestion text
  * suggests and fixes en/ru keyboard layout typos
 
+The main trick here is that another UL (suggesting typo fixed input string) with `kamil-autocomplete` class is created and shown when the original UL with the same class is hidden because there no matches with json data. When there is kamil autocomplete suggestion - the twin UL is hidden.
+
+This had to be done because by simply appending LI's to original UL doesn't allow to bind you custom events on LI's click.
 ```
 /*!
  * init Kamil autocomplete
